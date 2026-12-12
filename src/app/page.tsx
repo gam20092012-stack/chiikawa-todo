@@ -50,11 +50,11 @@ export default function DashboardPage() {
       {/* Add New Task Form */}
       <TactileCard>
         <form onSubmit={handleSubmit} className="space-y-3">
-          <div className="flex flex-wrap items-center gap-2">
+          <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={() => setTaskType("weeding")}
-              className={`px-3 py-1 rounded-full text-xs font-bold border-[1.5px] transition-colors duration-120 ${
+              className={`flex-1 px-3 py-1 rounded-full text-xs font-bold border-[1.5px] transition-colors duration-120 ${
                 taskType === "weeding"
                   ? "bg-weeding-container text-on-weeding-container border-weeding"
                   : "bg-surface-container-low text-on-surface-variant border-outline-variant"
@@ -65,7 +65,7 @@ export default function DashboardPage() {
             <button
               type="button"
               onClick={() => setTaskType("subjugation")}
-              className={`px-3 py-1 rounded-full text-xs font-bold border-[1.5px] transition-colors duration-120 ${
+              className={`flex-1 px-3 py-1 rounded-full text-xs font-bold border-[1.5px] transition-colors duration-120 ${
                 taskType === "subjugation"
                   ? "bg-subjugation-container text-on-subjugation-container border-subjugation"
                   : "bg-surface-container-low text-on-surface-variant border-outline-variant"
